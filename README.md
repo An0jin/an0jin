@@ -55,3 +55,49 @@
 <li>
 <a href="https://www.koreascience.kr/article/JAKO202509257604755.page" target="_blank" rel="noreferrer"> A Real-Time Tourist Information and AR Experience System Using FastAPI and Unity</a>
 </li>
+
+<h3 align="left">📚 집필 교재 (Authored Textbooks)</h3>
+
+<table>
+  <tr>
+    <th width="32%">교재명 (Repository)</th>
+    <th width="45%">주요 커리큘럼</th>
+    <th width="23%">핵심 기술</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/an0jin/pytorch_vision_textbook_kr" target="_blank" rel="noreferrer">
+        <b>PyTorch 컴퓨터 비전 한국어 교재</b>
+      </a><br/>
+      <sub><code>an0jin/pytorch_vision_textbook_kr</code></sub>
+    </td>
+    <td>
+      • 이미지 기초 (OOP, 텐서, NumPy, 데이터 증강)<br/>
+      • 딥러닝 활용 (DataLoader, 전이학습, 모델 평가/관리, XPU)<br/>
+      • 딥러닝 심화 (객체 탐지 및 세그멘테이션)
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=PyTorch&logoColor=white"/><br/>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=NumPy&logoColor=white"/><br/>
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=Jupyter&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/an0jin/pydantic_ai_textbook_kr" target="_blank" rel="noreferrer">
+        <b>PydanticAI & RAG 한국어 교재</b>
+      </a><br/>
+      <sub><code>an0jin/pydantic_ai_textbook_kr</code></sub>
+    </td>
+    <td>
+      • PydanticAI 기초 (LLM 구조화 출력, Tool & RunContext)<br/>
+      • 실전 RAG 파이프라인 (Docker/SQL, 임베딩, PDF 파싱)<br/>
+      • LLM 심화 (Graph 워크플로우, Eval 모델 평가)
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/PydanticAI-E92063?style=flat-square&logo=Pydantic&logoColor=white"/><br/>
+      <img src="https://img.shields.io/badge/RAG-4B8BBE?style=flat-square"/><br/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white"/>
+    </td>
+  </tr>
+</table>
